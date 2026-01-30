@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+librosa
+soundfile
+pydub
+torch
+torchaudio
+transformers
+scikit-learn
+datasets
+TTS
+numpy
+scipy
